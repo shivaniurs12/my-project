@@ -1,0 +1,192 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#nav{
+    display: flex;
+}
+
+
+#left_nav div:first-child{
+    
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 30px;
+    padding-top: 20px;
+
+    
+
+
+}
+#left_nav div>i{
+    left: 20px;
+
+}
+
+
+
+/* #left_nav div:last-child{
+    
+    align-items: center;
+    
+    width: 549px;
+    height: 36px;
+    border: 1px solid rgba(0,0,0,0.2);
+    border-radius: 3px; */
+
+
+
+#left_nav{
+    display: flex;
+    
+    gap: 10px;
+    height: 60px;
+    width: 60vw;
+    border: 1px solid black;
+    align-items: center;
+    
+
+
+}
+#left_nav div>input{
+    width: 30vw;
+    height: 40px;
+    border-radius: 3px;
+    border: 1px solid rgba(0,0,0,0.1);
+}
+placeholder{
+    color: rgba(0,0,0,0.3s);
+    text-align: center;
+}
+    
+    
+
+/* #left_nav div:last-child{
+    width: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 3px;
+    gap: 1px; */
+#right_nav{
+    display: flex;
+    width: 30vw;
+    height: 60px;
+    justify-content: end;
+    align-items: center;
+    gap: 20px;
+    
+
+}
+#right_nav select{
+    width: 5vw;
+    height: 60px;
+    gap: 30px;
+    border: 0px;
+
+    
+    
+
+}
+#right_nav button{
+    background-color: red;
+    color: white;
+    width: 3vw;
+    height: 30px;
+    border-radius: 5px;
+    gap: 20px;
+    border: 0px;
+    
+}
+#right_nav i{
+
+    font-size: 20px;
+}
+article{
+    display: flex;
+    background-color: #F5F5F5;
+    width: 100vw;
+    height: 50px;
+    justify-content: space-around;
+    align-items: center;
+}
+#one{
+    display: flex;
+    gap: 30px;
+}
+#two{
+    display: flex;
+    gap: 30px;
+}
+#fig{
+    height: 350px;
+    width: 100vw;
+    border: 1px solid black;
+    animation: slideshow 10s infinite ;
+    background-size: cover;
+}
+@keyframes slideshow{
+    0%{
+        background-image: url("../../assets/scroll1.png");
+        
+    }
+    33%{
+        background-image: url("../../assets/scroll2.png");
+    }
+    66%{
+        background-image: url("../../assets/scroll3.png");
+    }
+    100%{
+        background-image: url("../../assets/scroll1.png");
+    }
+    
+}
+h1{
+    font-weight: bolder;
+    margin-top: 30px;
+    margin-left: 100px;
+}
+#movies{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 10px;
+    
+
+}
+#movies figure>img{
+    height: 390px;
+    width: 13vw;
+    
+    border-radius: 10px;
+}
+#movies figcaption{
+    font-weight: bolder;
+}
+#movies p{
+    color: rgba(0,0,0,0.5);
+}
+#longimg img{
+    margin-left: 200px;
+    margin-top: 100px;
+    width: 80vw;
+    height: 100px;
+    border-radius: ;
+}
+
+
+
+    
+
+
+
+
+
+
+
+
+
